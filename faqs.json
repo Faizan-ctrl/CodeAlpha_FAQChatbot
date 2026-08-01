@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is Convertly?",
+    "answer": "Convertly is a free online tool that lets you convert files between formats, including Image to Text (OCR), PDF to Word, Image to PDF, and PDF to Images."
+  },
+  {
+    "question": "Is Convertly free to use?",
+    "answer": "Yes, Convertly is completely free to use. It is supported by ad revenue instead of subscriptions."
+  },
+  {
+    "question": "Do I need to create an account to use Convertly?",
+    "answer": "No account is required. You can upload a file and convert it immediately without signing up."
+  },
+  {
+    "question": "What file formats does Convertly support?",
+    "answer": "Convertly currently supports Image-to-Text (OCR), PDF-to-Word, Image-to-PDF, and PDF-to-Images conversions."
+  },
+  {
+    "question": "How accurate is the OCR text extraction?",
+    "answer": "The OCR engine works best on clear, well-lit images with readable text. Accuracy may decrease with blurry photos, handwriting, or low-resolution scans."
+  },
+  {
+    "question": "Is there a file size limit for uploads?",
+    "answer": "Yes, uploads are limited to keep conversions fast and reliable. Very large files may need to be split before uploading."
+  },
+  {
+    "question": "Are my uploaded files stored on your servers?",
+    "answer": "Uploaded files are processed temporarily for conversion and are not kept permanently on the server."
+  },
+  {
+    "question": "Can I convert multiple files at once?",
+    "answer": "Currently, Convertly processes one file at a time to ensure accuracy and speed."
+  },
+  {
+    "question": "Why did my PDF to Word conversion lose formatting?",
+    "answer": "Complex layouts, tables, or scanned PDFs can sometimes lose formatting during conversion. Text-based PDFs convert most reliably."
+  },
+  {
+    "question": "Does Convertly work on mobile devices?",
+    "answer": "Yes, Convertly works in any modern mobile or desktop browser without needing an app installation."
+  },
+  {
+    "question": "What browsers are supported?",
+    "answer": "Convertly works on all modern browsers including Chrome, Firefox, Edge, and Safari."
+  },
+  {
+    "question": "How do I report a bug or issue?",
+    "answer": "You can report bugs or issues through the contact link on the website, and the team will look into it as soon as possible."
+  },
+  {
+    "question": "Will Convertly add more file conversion types in the future?",
+    "answer": "Yes, more conversion types are planned based on user demand and feedback."
+  },
+  {
+    "question": "Why does Convertly show ads?",
+    "answer": "Convertly is supported by advertising instead of subscription fees, which keeps the tool free for everyone."
+  },
+  {
+    "question": "Is my data secure when I upload a file?",
+    "answer": "Files are transmitted securely and are only used temporarily to perform the requested conversion."
+  }
+]
